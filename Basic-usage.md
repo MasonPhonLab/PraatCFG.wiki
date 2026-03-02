@@ -1,7 +1,7 @@
 The basic usage of the script at present is to pass in grammar and script command line arguments. A basic example can be run using the sample scripts in the `tests` folder.
 
 ```bash
-ython pcfg.py --grammar=praat_cfg_grammar.lark --script=tests/broken_for.praat
+python pcfg.py --grammar=praat_cfg_grammar.lark --script=tests/broken_for.praat
 ```
 
 Running this command yields the following error:
